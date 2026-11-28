@@ -2,7 +2,7 @@
 window.RW_DATA = {
  "site": {
   "name": "RecompWatch",
-  "release": "2026-11-23T10:36:00.000Z",
+  "release": "2026-11-23T09:36:00.000Z",
   "sourceUrl": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/",
   "issues": "https://github.com/YOUR_NAME/YOUR_REPO/issues",
   "history": [
@@ -116,7 +116,7 @@ window.RW_DATA = {
    "name": "Whiplash",
    "by": "pro/Whiplash",
    "url": "",
-   "avatar": "https://media.tenor.com/UpYlrysKkAsAAAAe/whiplash-fletcher.png",
+   "avatar": "https://fluxerusercontent.com/icons/1575526993343029248/b4107fb0.webp?size=320",
    "tags": [
     "gta6"
    ],
