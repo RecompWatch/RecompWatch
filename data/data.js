@@ -2,7 +2,7 @@
 window.RW_DATA = {
  "site": {
   "name": "RecompWatch",
-  "release": "2026-11-23T11:36:00.000Z",
+  "release": "2026-11-23T10:36:00.000Z",
   "sourceUrl": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/",
   "issues": "https://github.com/YOUR_NAME/YOUR_REPO/issues",
   "history": [
@@ -110,6 +110,47 @@ window.RW_DATA = {
   }
  ],
  "projects": [
+  {
+   "id": "Whiplash-project",
+   "stage": "race",
+   "name": "Whiplash",
+   "by": "pro/Whiplash",
+   "url": "",
+   "avatar": "https://media.tenor.com/UpYlrysKkAsAAAAe/whiplash-fletcher.png",
+   "tags": [
+    "gta6"
+   ],
+   "summary": "Whiplash is an unofficial community project aiming to run Grand Theft Auto VI on PC, formed amid widespread takedowns of earlier homebrew efforts like Project Leonida. Rockstar Games has not released an official PC version of GTA 6",
+   "score": 99,
+   "works": [
+    "Stable 30 fps",
+    "99% of consoles visuals"
+   ],
+   "blocks": [
+    "Tailored for mid-high range PCs for now",
+    "Still not optimized enough"
+   ],
+   "metrics": [],
+   "stars": "",
+   "forks": "",
+   "issues": "",
+   "commits": "",
+   "pushed": "",
+   "reviewed": "2026-11-28",
+   "archived": false,
+   "archivedNote": "",
+   "download": "",
+   "paidPrice": "25",
+   "paidLink": "aHR0cHM6Ly94LmNvbS9oNG5raWNr",
+   "videos": [
+    {
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1y72tw4/removed_by_moderator/",
+     "label": ""
+    }
+   ],
+   "updates": [],
+   "links": []
+  },
   {
    "id": "Roro",
    "stage": "race",
